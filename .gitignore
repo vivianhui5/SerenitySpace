@@ -1,0 +1,6 @@
+instance/
+*.db
+__pycache__/
+*.pyc
+*.code-workspace
+.DS_Store
